@@ -2,7 +2,9 @@
 import Site from '../layouts/Site.astro';
 ---
 <Site title="About"><article><h1>About</h1>
-<p>I'm Subash Ramanathan. I've spent most of my career building the systems behind other systems. Somewhere along the way, I developed a habit of looking one layer below whatever I was working on.</p>
-<p>At eBay, that meant digging into how a database decides which query plan to use. More recently, working on AI infrastructure got me curious about how inference engines share hardware between requests. That took me all the way down to floating-point arithmetic in a GPU kernel.</p>
-<p>Every answer seems to lead to another question. This is where I write about what I find along the way.</p>
+<p>I'm Subash Ramanathan. I've spent most of my career building the systems behind other systems.</p>
+<p>One of the more interesting problems with databases was figuring out why a query that ran just fine yesterday was slow today. Same query, same hardware. So what changed?</p>
+<p>Sometimes the answer had more to do with what the database thought the data looked like than with the data itself. I ended up spending quite a bit of time figuring out how the database came to those conclusions.</p>
+<p>These days I work on AI infrastructure. When I see the same model running at different speeds on the same hardware, I find myself asking pretty much the same questions. Only now I end up reading about how an inference engine batches requests or what a GPU kernel is doing.</p>
+<p>I suppose a lot of what I know today came from trying to figure out something else. This is where I write about those detours.</p>
 <a href="/projects/">Explore my projects</a></article></Site>
