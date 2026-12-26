@@ -8,9 +8,6 @@ Edit Projects and About in `src/pages/`, and shared navigation in `src/layouts/S
 
 ## Publishing
 
-[recursivecuriosity.dev](https://recursivecuriosity.dev) runs on Cloudflare Pages. Deploy from a clean main branch after pushing your changes to GitHub. Git pushes alone do not deploy the site.
+[recursivecuriosity.dev](https://recursivecuriosity.dev) runs on Cloudflare Pages.
 
-```sh
-npm run build
-npx wrangler@4.177.0 pages deploy dist --project-name recursivecuriosity --branch main
-```
+Run `npm run build` and upload the contents of `dist/` to the recursivecuriosity Pages project in the personal Cloudflare account. Git pushes alone do not deploy the site.

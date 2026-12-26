@@ -14,5 +14,5 @@ const current=Astro.url.pathname.split('/')[1] || 'writing';
 <header><a class="brand" href="/"><img src="/mark.svg" alt="" width="30" height="30"/>Subash Ramanathan</a>
 <nav>{['Writing','Projects','About'].map(label=><a href={label==='Writing'?'/':'/'+label.toLowerCase()+'/'} aria-current={current===label.toLowerCase()?'page':undefined}>{label}</a>)}</nav></header>
 <main><slot/></main>
-<footer><span>© {new Date().getFullYear()} Subash Ramanathan</span><a href="https://github.com/subashram">GitHub</a><a href="https://www.linkedin.com/in/subashram/">LinkedIn</a></footer>
+<footer><span>© {new Date().getFullYear()} Subash Ramanathan</span><a href="https://github.com/subashram">GitHub</a><a href="https://www.linkedin.com/in/subashram/">LinkedIn</a><a href="https://x.com/subashram" aria-label="Subash Ramanathan on X">X</a></footer>
 </body></html>
