@@ -1,5 +1,12 @@
 ---
 import Site from '../layouts/Site.astro';
+const hexagons = Array.from({length: 35}, (_, layer) => {
+  const radius = 141 * 0.928 ** layer;
+  return Array.from({length: 6}, (_, vertex) => {
+    const angle = (vertex + layer * 0.141) * Math.PI / 3;
+    return `${(radius * Math.sin(angle)).toFixed(4)},${(-radius * Math.cos(angle)).toFixed(4)}`;
+  }).join(' ');
+});
 const notes = Object.values(import.meta.glob('./writing/*.md',{eager:true})).sort((a,b)=>b.frontmatter.date.localeCompare(a.frontmatter.date));
 ---
 <Site>
@@ -7,8 +14,8 @@ const notes = Object.values(import.meta.glob('./writing/*.md',{eager:true})).sor
 <div><h1>Recursive Curiosity</h1>
 <p class="tag">Still looking for the base case.</p>
 <p>Notes on distributed systems, AI infrastructure, and the things I find one layer below.</p></div>
-<svg viewBox="-150 -150 300 300" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
-{Array.from({length:38},(_,i)=>{const r=119*Math.pow(.925,i);return <rect x={-r} y={-r} width={2*r} height={2*r} transform={'rotate('+(i*4.9-10)+')'}/>})}
+<svg viewBox="-150 -150 300 300" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35">
+  {hexagons.map(points => <polygon points={points}/>)}
 </svg></div>
 <section><h2>Writing</h2>
 {notes.map(({url,frontmatter:post})=><a class="row" href={url}><div><h3>{post.title}</h3><p>{post.description}</p></div><small>{post.topic}</small></a>)}
