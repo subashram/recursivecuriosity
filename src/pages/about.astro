@@ -2,9 +2,11 @@
 import Site from '../layouts/Site.astro';
 ---
 <Site title="About"><article><h1>About</h1>
-<p>I'm Subash Ramanathan. I've spent most of my career building the systems behind other systems.</p>
-<p>One of the more interesting problems with databases was figuring out why a query that ran just fine yesterday was slow today. Same query, same hardware. So what changed?</p>
-<p>Sometimes the answer had more to do with what the database thought the data looked like than with the data itself. I ended up spending quite a bit of time figuring out how the database came to those conclusions.</p>
-<p>These days I work on AI infrastructure. When I see the same model running at different speeds on the same hardware, I find myself asking pretty much the same questions. Only now I end up reading about how an inference engine batches requests or what a GPU kernel is doing.</p>
-<p>I suppose a lot of what I know today came from trying to figure out something else. This is where I write about those detours.</p>
+<p>I'm Subash Ramanathan. I've spent most of my career building things that work behind the scenes.</p>
+<p>Years ago, we kept running out of space in our data centers. Every time we upgraded or moved servers, we had to move a lot of data between databases. After doing that a few times, I got interested in how much of the work we could get rid of.</p>
+<p>I built a tool to move the data. Somewhere along the way, the more interesting question became, “Why do the other teams need us to do this for them?” Eventually they could run the jobs themselves and recover when something went wrong.</p>
+<p>I still think that's one of the nicer parts of building a platform. You spend all this time figuring out how something works so somebody else doesn't have to call you.</p>
+<p>These days I work on AI infrastructure. Getting a GPU ready for someone to use got me wondering how we'd know it was performing as it should. And when two runs of the same model give you different numbers, where do you start looking?</p>
+<p>My usual approach is to build something small and try it out. I almost always find something I hadn't accounted for. Occasionally I even get back to the problem I started with.</p>
+<p>This is where I write about what I learn along the way.</p>
 <a href="/projects/">Explore my projects</a></article></Site>
