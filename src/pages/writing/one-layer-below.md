@@ -14,7 +14,7 @@ I spent a good part of my career working with databases. You start with a query 
 
 Some of the more interesting problems I have worked on came from going down that path.
 
-Years ago, at eBay, we were spending a considerable amount of compute collecting statistics so the database optimizer could make better decisions. Given how fast the data was growing, collecting those statistics was becoming an expensive operation in itself.
+Years ago, we were spending a considerable amount of compute collecting statistics so the database optimizer could make better decisions. Given how fast the data was growing, collecting those statistics was becoming an expensive operation in itself.
 
 What bothered me was that we were repeatedly doing a lot of work to learn something we already knew.
 
