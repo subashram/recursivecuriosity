@@ -1,0 +1,15 @@
+---
+import Site from '../layouts/Site.astro';
+const notes = Object.values(import.meta.glob('./writing/*.md',{eager:true})).sort((a,b)=>b.frontmatter.date.localeCompare(a.frontmatter.date));
+---
+<Site>
+<div class="hero">
+<div><h1>Recursive Curiosity</h1>
+<p class="tag">Still looking for the base case.</p>
+<p>Notes on distributed systems, AI infrastructure, and the things I find one layer below.</p></div>
+<svg viewBox="-150 -150 300 300" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+{Array.from({length:38},(_,i)=>{const r=119*Math.pow(.925,i);return <rect x={-r} y={-r} width={2*r} height={2*r} transform={'rotate('+(i*4.9-10)+')'}/>})}
+</svg></div>
+<section><h2>Writing</h2>
+{notes.map(({url,frontmatter:post})=><a class="row" href={url}><div><h3>{post.title}</h3><p>{post.description}</p></div><small>{post.topic}</small></a>)}
+</section></Site>

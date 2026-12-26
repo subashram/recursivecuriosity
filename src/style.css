@@ -1,0 +1,45 @@
+:root{--blue:#244fc9;--rule:#d8dce2;--serif:'Newsreader Variable',Georgia,serif;color:#171d28;background:#fcfcfa;font-family:'Inter Variable',sans-serif}
+*{box-sizing:border-box}
+body{width:min(960px,88%);margin:auto;min-height:100svh;display:flex;flex-direction:column}
+header,nav,footer,.brand,.hero,.row{display:flex;align-items:center}
+header,footer{gap:24px;font-size:.92rem;padding:28px 0}
+header{justify-content:space-between;border-bottom:1px solid var(--rule)}
+.brand{gap:12px;font-weight:610;letter-spacing:-.03em;font-size:1.04rem}
+nav{gap:30px}
+a{color:inherit;text-decoration:none}
+a:hover,[aria-current],article a,.tag{color:var(--blue)}
+a:hover,article a{text-decoration:underline;text-underline-offset:4px}
+.hero{justify-content:space-between;gap:1rem;padding:52px 0 58px}
+.hero svg{width:26%;color:var(--blue);flex:none}
+h1,h2,h3,p{margin:0}
+h1,h3,article h2{font-family:var(--serif);font-weight:490;letter-spacing:-.04em;line-height:1.1}
+h1{font-size:clamp(3rem,6.75vw,4.9rem)}
+.tag{font:italic 1.65rem/1.4 Georgia,serif;margin:6px 0 18px}
+p{color:#485263;line-height:1.6}
+.hero p:last-child{max-width:460px;font-size:1.12rem}
+section h2,small{font:500 .84rem/1.5 ui-monospace,monospace;color:var(--blue)}
+section h2{text-transform:uppercase;letter-spacing:.12em;padding-bottom:11px;border-bottom:1px solid}
+.row{justify-content:space-between;gap:18px;padding:26px 0;border-bottom:1px solid var(--rule)}
+.row:hover{text-decoration:none}
+h3{font-size:1.78rem;letter-spacing:-.025em}
+.row p{margin-top:7px}
+.row small{color:#515c6c}
+main{padding-bottom:68px}
+footer{margin-top:auto;color:#505969;font-size:.875rem}
+footer span{margin-right:auto}
+article{max-width:680px;margin:64px auto 0}
+article h1{font-size:clamp(2.6rem,5vw,3.65rem);margin:14px 0 28px}
+article h2{font-size:2rem;margin:40px 0 12px}
+article p{font-size:1.12rem;line-height:1.8;margin-bottom:20px;color:#303a49}
+@media(max-width:760px){
+header{flex-wrap:wrap;gap:18px;padding:20px 0}
+nav{gap:20px}
+.hero{padding:44px 0;position:relative}
+.hero svg{position:absolute;width:23%;right:0;top:43px}
+.hero h1{max-width:74%;font-size:clamp(2.6rem,10vw,3.6rem)}
+.tag{font-size:1.3rem;margin-top:14px}
+.row{flex-direction:column-reverse;align-items:start;gap:8px}
+h3{font-size:1.55rem}
+footer{flex-wrap:wrap;gap:14px}
+article{margin-top:40px}
+}

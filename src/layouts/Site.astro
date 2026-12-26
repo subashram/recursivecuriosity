@@ -1,0 +1,18 @@
+---
+import '@fontsource-variable/inter/index.css';
+import '@fontsource-variable/newsreader/index.css';
+import '../style.css';
+const {title,description="Subash Ramanathan’s notes on distributed systems, AI infrastructure and developer tools."}=Astro.props;
+const current=Astro.url.pathname.split('/')[1] || 'writing';
+---
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width"/>
+<title>{title ? title+' · Recursive Curiosity' : 'Recursive Curiosity · Subash Ramanathan'}</title>
+<meta name="description" content={description}/><link rel="icon" href="/mark.svg"/>
+</head><body>
+<header><a class="brand" href="/"><img src="/mark.svg" alt="" width="30" height="30"/>Subash Ramanathan</a>
+<nav>{['Writing','Projects','About'].map(label=><a href={label==='Writing'?'/':'/'+label.toLowerCase()+'/'} aria-current={current===label.toLowerCase()?'page':undefined}>{label}</a>)}</nav></header>
+<main><slot/></main>
+<footer><span>© {new Date().getFullYear()} Subash Ramanathan</span><a href="https://github.com/subashram">GitHub</a><a href="https://www.linkedin.com/in/subashram/">LinkedIn</a></footer>
+</body></html>
